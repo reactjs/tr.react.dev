@@ -536,7 +536,7 @@ root.render(<App />);
 ```
 
 ```js
-import { useState, useEffect } from 'react';
+import { useEffect } from 'react';
 import { createConnection } from './chat.js';
 
 const serverUrl = 'https://localhost:1234';
@@ -1225,7 +1225,11 @@ li {
 
 </Sandpack>
 
+<<<<<<< HEAD
 Artık StrictMode'da ilk mount sırasında, ref geri çağırmaları tamamen kurulur, temizlenir ve tekrar kurulur:
+=======
+Now on initial mount in StrictMode, the ref callbacks are all setup, cleaned up, and setup again:
+>>>>>>> 15653c0f9b95d6c4845e614e5bcc94c7ee2128f6
 
 ```
 ...
