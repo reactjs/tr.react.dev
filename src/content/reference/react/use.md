@@ -4,11 +4,7 @@ title: use
 
 <Intro>
 
-<<<<<<< HEAD
-`use`, bir [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) veya [context](/learn/passing-data-deeply-with-context) değerini okumanızı sağlayan bir React API’sidir.
-=======
-`use` is a React API that lets you read a resource during rendering, such as a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) or [context](/learn/passing-data-deeply-with-context).
->>>>>>> f3d9794fc31f4a3faf7e863984d37f4ae86b3290
+`use`, rendering sırasında [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) veya [context](/learn/passing-data-deeply-with-context) gibi bir resource’u okumanızı sağlayan bir React API’sidir.
 
 ```js
 const value = use(resource);
@@ -85,9 +81,6 @@ Promise’in resolved value’su.
 
 ---
 
-<<<<<<< HEAD
-## Kullanım (Context) {/*usage-context*/}
-=======
 ### <CanaryBadge /> `use(browser())` {/*use-browser*/}
 
 Call `use` with the value returned by [`browser`](/reference/react-dom/browser) in a component that should only render in the browser:
@@ -102,27 +95,26 @@ function BrowserOnly() {
 }
 ```
 
-During server rendering, the component calling `use(browser())` suspends and React includes the closest [`<Suspense>`](/reference/react/Suspense) boundary's fallback in the HTML. In the browser, `use(browser())` returns `undefined`, so the component renders normally.
+Server rendering sırasında `use(browser())` çağıran component suspend olur ve React, en yakın [`<Suspense>`](/reference/react/Suspense) boundary’sinin fallback’ini HTML’e dahil eder. Browser’da `use(browser())`, `undefined` döndürür; böylece component normal şekilde render edilir.
 
-[See an example below.](#rendering-a-component-only-in-the-browser)
+[Aşağıdaki örneğe bakın.](#rendering-a-component-only-in-the-browser)
 
-#### Parameters {/*browser-parameters*/}
+#### Parametreler {/*browser-parameters*/}
 
-* `browserValue`: The value returned by [`browser`](/reference/react-dom/browser).
+* `browserValue`: [`browser`](/reference/react-dom/browser) tarafından döndürülen value.
 
-#### Returns {/*browser-returns*/}
+#### Döndürür {/*browser-returns*/}
 
-`use(browser())` returns `undefined` in the browser.
+`use(browser())`, browser’da `undefined` döndürür.
 
-#### Caveats {/*browser-caveats*/}
+#### Uyarılar {/*browser-caveats*/}
 
-* The component calling `use(browser())` must be inside a `<Suspense>` boundary during server rendering. Without one, server rendering fails.
-* In a React Server Components app, `use(browser())` must be called from a [Client Component](/reference/rsc/use-client), not a [Server Component](/reference/rsc/server-components).
+* `use(browser())` çağıran component, server rendering sırasında bir `<Suspense>` boundary’si içinde olmalıdır. Aksi takdirde server rendering başarısız olur.
+* Bir React Server Components app’inde, `use(browser())` bir [Server Component](/reference/rsc/server-components) içinden değil, bir [Client Component](/reference/rsc/use-client) içinden çağrılmalıdır.
 
 ---
 
-## Usage (Context) {/*usage-context*/}
->>>>>>> f3d9794fc31f4a3faf7e863984d37f4ae86b3290
+## Kullanım (Context) {/*usage-context*/}
 
 ### `use` ile context okumak {/*reading-context-with-use*/}
 
@@ -1324,16 +1316,13 @@ async function getData(url) {
 
 ---
 
-<<<<<<< HEAD
-## Sorun Giderme {/*troubleshooting*/}
-=======
-## Usage (Browser) {/*usage-browser*/}
+## Kullanım (Browser) {/*usage-browser*/}
 
-### <CanaryBadge /> Rendering a component only in the browser {/*rendering-a-component-only-in-the-browser*/}
+### <CanaryBadge /> Bir component’i yalnızca browser’da render etme {/*rendering-a-component-only-in-the-browser*/}
 
-Pass the value returned by [`browser`](/reference/react-dom/browser) to `use` inside a component that should only render in the browser.
+Yalnızca browser’da render edilmesi gereken bir component içinde [`browser`](/reference/react-dom/browser) tarafından döndürülen value’yu `use`’a geçirin.
 
-Click **Reload** to see the loading fallback in the initial HTML. After hydration, React displays the draft loaded from `localStorage`.
+Initial HTML içindeki loading fallback’i görmek için **Reload**’a tıklayın. Hydration sonrasında React, `localStorage`’dan yüklenen draft’ı gösterir.
 
 <Sandpack>
 
@@ -1482,7 +1471,6 @@ During server rendering, `use(browser())` suspends the component and React inclu
 ---
 
 ## Troubleshooting {/*troubleshooting*/}
->>>>>>> f3d9794fc31f4a3faf7e863984d37f4ae86b3290
 
 ### Şu hatayı alıyorum: "Suspense Exception: This is not a real error!" {/*suspense-exception-error*/}
 
