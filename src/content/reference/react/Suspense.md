@@ -2379,11 +2379,11 @@ Sunucu HTML'i yükleniyor çarkını içerecektir. İstemci tarafında yükleniy
 
 ---
 
-### <CanaryBadge /> Browser-only content için fallback sağlama {/*providing-a-fallback-for-browser-only-content*/}
+### <CanaryBadge /> Providing a fallback for browser-only content {/*providing-a-fallback-for-browser-only-content*/}
 
-Bir Suspense boundary, browser-only bir component için fallback sağlayabilir. Component’i `<Suspense>` ile sarın ve içinde [`use(browser())`](/reference/react/use#use-browser) çağırın.
+A Suspense boundary can provide a fallback for a browser-only component. Wrap the component in `<Suspense>` and call [`use(browser())`](/reference/react/use#use-browser) inside it.
 
-Initial HTML içindeki loading fallback’i görmek için **Reload**’a tıklayın. Hydration sonrasında React, `localStorage`’dan yüklenen draft’ı gösterir.
+Click **Reload** to see the loading fallback in the initial HTML. After hydration, React displays the draft loaded from `localStorage`.
 
 <Sandpack>
 
