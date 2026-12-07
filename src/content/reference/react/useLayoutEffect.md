@@ -734,7 +734,11 @@ Bununla birlikte bu sorunla karşılaştığınızda seçebileceğiniz birkaç f
 
 - `useLayoutEffect`'i [`useEffect`](/reference/react/useEffect) ile değiştirin. Bu, React'a ekrana çizme işlemini bloke etmesine gerek olmadan ilk render sonucunu görüntüleyebileceğini söyler (çünkü efektiniz çalışmadan önce HTML render edilmiş olacaktır).
 
+<<<<<<< HEAD
 - <CanaryBadge /> Alternatif olarak, component’i browser-only olarak işaretlemek için [`use(browser())`](/reference/react/use#use-browser) çağırın. React, server rendering sırasında en yakın [`<Suspense>`](/reference/react/Suspense) boundary’sine kadar olan content’i bir loading fallback (örneğin spinner veya glimmer) ile değiştirir.
+=======
+- Alternatively, call [`use(browser())`](/reference/react/use#use-browser) to mark the component as browser-only. React will replace its content up to the closest [`<Suspense>`](/reference/react/Suspense) boundary with a loading fallback (for example, a spinner or a glimmer) during server rendering.
+>>>>>>> db4c455c987537e4f28a0ac10aa79f81e7756f05
 
 - Alternatif olarak, [component’inizi client-only olarak işaretleyin.](/reference/react/Suspense#providing-a-fallback-for-server-errors-and-client-only-content) Bu, React’e server rendering sırasında en yakın `<Suspense>` boundary’sine kadar olan content’i bir loading fallback ile değiştirmesini söyler.
 
