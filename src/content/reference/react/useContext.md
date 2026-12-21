@@ -1366,7 +1366,11 @@ Ağaçta `value` verilmemiş bir sağlayıcı olabilir:
 
 `value` belirtmeyi unutursanız, `value={undefined}` geçmiş gibi davranır .
 
+<<<<<<< HEAD
 Yanlışlıkla farklı bir özellik adı kullanmış da olabilirsiniz:
+=======
+You may have also used a different prop name by mistake:
+>>>>>>> 3d9862bce9612a3aefb110d6e1f623e907e8bce2
 
 ```js {1,2}
 // 🚩 Çalışmıyor: prop “değer” olarak adlandırılmalıdır
