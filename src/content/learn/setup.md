@@ -1,30 +1,30 @@
 ---
-title: Setup
+title: Yapılandırma
 ---
 <Intro>
 
 
-React integrates with tools like editors, TypeScript, browser extensions, and compilers. This section will help you get your environment set up.
+React; editörler, TypeScript, tarayıcı eklentileri ve derleyiciler gibi araçlarla birlikte çalışır. Bu bölüm, geliştirme ortamınızı hazırlamanıza yardımcı olacaktır.
 
 
 </Intro>
 
-## Editor Setup {/*editor-setup*/}
+## Editör Kurulumu {/*editor-setup*/}
 
-See our [recommended editors](/learn/editor-setup) and learn how to set them up to work with React.
+[Önerdiğimiz editörlere](/learn/editor-setup) göz atın ve bu editörleri React ile çalışacak şekilde nasıl ayarlayacağınızı öğrenin.
 
-## Using TypeScript {/*using-typescript*/}
+## TypeScript Kullanımı {/*using-typescript*/}
 
-TypeScript is a popular way to add type definitions to JavaScript codebases. [Learn how to integrate TypeScript into your React projects](/learn/typescript).
+TypeScript, JavaScript kod tabanlarına tip tanımları eklemenin popüler bir yoludur. [TypeScript'i React projelerinize nasıl entegre edeceğinizi öğrenin](/learn/typescript).
 
 ## React Developer Tools {/*react-developer-tools*/}
 
-React Developer Tools is a browser extension that can inspect React components, edit props and state, and identify performance problems. Learn how to install it [here](learn/react-developer-tools).
+React Developer Tools; React bileşenlerini incelemenizi, prop'ları ve state'i düzenlemenizi ve performans sorunlarını belirlemenizi sağlayan bir tarayıcı eklentisidir. Nasıl yükleneceğini [buradan](learn/react-developer-tools) öğrenin.
 
 ## React Compiler {/*react-compiler*/}
 
-React Compiler is a tool that automatically optimizes your React app. [Learn more](/learn/react-compiler).
+React Compiler, React uygulamanızı otomatik olarak optimize eden bir araçtır. [Daha fazla bilgi edinin](/learn/react-compiler).
 
-## Next steps {/*next-steps*/}
+## Sonraki adımlar {/*next-steps*/}
 
-Head to the [Quick Start](/learn) guide for a tour of the most important React concepts you will encounter every day.
+Her gün karşılaşacağınız en önemli React kavramlarını tanımak için [Hızlı Başlangıç](/learn) rehberine göz atın.
